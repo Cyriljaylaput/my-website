@@ -17,7 +17,7 @@ export default function SquarespaceLogin() {
     }}>
       {/* 1. Header */}
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "40px" }}>
-        <Image src="/squarespace-logo.png" alt="Squarespace" width={40} height={40} style={{ objectFit: "contain" }} />
+        <Image src="/squarespace-logo.PNG" alt="Squarespace" width={40} height={40} style={{ objectFit: "contain" }} />
         <div style={{ fontSize: "11px", letterSpacing: "1px", cursor: "pointer", fontWeight: "600" }}>CREATE ACCOUNT</div>
       </div>
 
@@ -55,9 +55,9 @@ export default function SquarespaceLogin() {
 
           {/* Right Side: Socials */}
           <div style={{ width: "100%", maxWidth: "320px", display: "flex", flexDirection: "column", gap: "12px" }}>
-            <SocialButton iconPath="/gmail-logo.png" text="Continue with Google" />
-            <SocialButton iconPath="/apple-logo.png" text="Continue with Apple" />
-            <SocialButton iconPath="/facebook-logo.png" text="Continue with Facebook" />
+            <SocialButton iconPath="/gmail-logo.PNG" text="Continue with Google" />
+            <SocialButton iconPath="/apple-logo.PNG" text="Continue with Apple" />
+            <SocialButton iconPath="/facebook-logo.PNG" text="Continue with Facebook" />
           </div>
         </div>
 
